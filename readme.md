@@ -2,6 +2,8 @@
 
 Automated installation script for Janus WebRTC Gateway with PowerDNS, SSL certificates, and TURN server support.
 
+**Repository:** https://github.com/Grkmyldz148/janus-server-full-automated-script
+
 ## Features
 
 - Fully automated installation
@@ -52,7 +54,7 @@ ns2.yourdomain.com
 
 ```bash
 # Download the script
-wget https://raw.githubusercontent.com/Grkmyldz148/janus-auto-install/main/janus-auto-install.sh
+wget https://raw.githubusercontent.com/Grkmyldz148/janus-server-full-automated-script/main/janus-auto-install.sh
 
 # Make executable
 chmod +x janus-auto-install.sh
@@ -227,6 +229,9 @@ Contributions are welcome! Please:
 
 MIT License - see LICENSE file for details
 
+- Website: https://gorkemyildiz.com
+- Email: grkmyldz58@gmail.com
+
 ## Credits
 
 - [Janus Gateway](https://github.com/meetecho/janus-gateway) by Meetecho
@@ -242,5 +247,7 @@ MIT License - see LICENSE file for details
 
 ## Support
 
-- Issues: https://github.com/Grkmyldz148/janus-auto-install/issues
-- Discussions: https://github.com/Grkmyldz148/janus-auto-install/discussions
+- Issues: https://github.com/Grkmyldz148/janus-server-full-automated-script/issues
+- Discussions: https://github.com/Grkmyldz148/janus-server-full-automated-script/discussions
+- Email: grkmyldz58@gmail.com
+- Website: https://gorkemyildiz.com
